@@ -5,47 +5,58 @@ import "./Projects.css";
 function Projects() {
   const projects = [
     {
-      title: "Flyway Realms",
-      techStack: ["React.js", "CSS"],
-      role: "Frontend Architect",
+      title: "DropZone",
+      techStack: ["Mern Stack", "React.js", "Node.js", "MongoDB"],
+      role: "Full Stack Developer",
       year: "2024",
       highlights: [
-        "Built a fantasy-themed travel booking SPA simulating inter-realm navigation.",
-        "Architected reusable components and custom CSS styling for unique immersive UI.",
-        "Focused on high performance, lazy loading routes, and responsive grid layouts."
+        "Developed a cloud storage web application with secure file upload/download features.",
+        "Implemented user authentication and file management using JWT and MongoDB.",
+        "Designed responsive UI with React.js ensuring seamless user experience across devices."
       ]
     },
     {
-      title: "Flight Booking UI",
-      techStack: ["HTML", "CSS"],
+      title: "BeatsFlow",
+      techStack: ["React.js", "CSS", "HTML5"],
       role: "UI Designer & Developer",
-      year: "2023",
+      year: "2024",
       highlights: [
-        "Developed a modern flight booking interface with semantic HTML structure.",
-        "Designed clean visual hierarchy prioritizing legibility, spacing, and responsiveness.",
-        "Optimized layout for tablets and mobile using flex/grid mix with CSS media queries."
+        "Created a music streaming web app with dynamic playlists and user-friendly interface.",
+        "Implemented responsive design principles for optimal viewing on various devices.",
+        "Focused on intuitive navigation and engaging user experience."
       ]
     },
     {
-      title: "My Self (Portfolio Website)",
-      techStack: ["React.js", "CSS", "React Router"],
+      title: "Notely",
+      techStack: ["React.js"],
       role: "Full Stack Developer",
-      year: "2025",
+      year: "2024",
       highlights: [
-        "Developed a modular animated portfolio inspired by social media layouts.",
-        "Integrated sections like About, Skills, Projects with smooth scroll and navigation.",
-        "Emphasized recruiter-friendly UI with clean typography and performance optimizations."
+        "Built a note-taking web application with real-time synchronization and markdown support.",
+        "Utilized React.js for frontend development ensuring a smooth and responsive UI.",
+        "Implemented local storage and cloud sync features for data persistence."
       ]
     },
     {
-      title: "Crypto Tracker AI",
-      techStack: ["React.js", "Node.js", "MongoDB"],
-      role: "Lead Developer",
+      title: "Apple UI",
+      techStack: ["HTML5", "CSS"],
+      role: "Frontend Developer",
       year: "2025",
       highlights: [
-        "Built an AI-powered dashboard to track crypto-based income and cross-market trades.",
-        "Used Node.js for secure backend API and MongoDB for wallet data tracking.",
-        "UI designed for clarity, minimal latency, and clean wallet analysis."
+        "Developed a replica of Apple's product pages focusing on clean design and usability.",
+        "Implemented responsive layouts to ensure compatibility across devices.",
+        "Emphasized visual aesthetics and user engagement through interactive elements."
+      ]
+    },
+     {
+      title: "AirBnB Clone",
+      techStack: ["HTML5", "CSS"],
+      role: "Frontend Developer",
+      year: "2024",
+      highlights: [
+        "Developed a replica of AirBnB's homepage focusing on layout and design accuracy.",
+        "Implemented responsive design to ensure accessibility across all devices.",
+        "Focused on user engagement through interactive elements and clear navigation."
       ]
     }
   ];

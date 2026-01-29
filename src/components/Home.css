@@ -1,13 +1,15 @@
-/* src/components/Home.css */
+/* Enterprise-level Home Page Styles */
 
 :root {
-  --primary-color: #f10000;       /* Xiaomi Orange */
-  --accent-color: #111827;        /* Deep Gray */
-  --subtext-color: #4b5563;       /* Neutral Gray */
+  --primary-color: #667eea;
+  --secondary-color: #764ba2;
+  --accent-color: #111827;
+  --subtext-color: #4b5563;
   --background-color: #ffffff;
   --section-background: #f8f9fa;
   --border-color: #e5e7eb;
   --max-width: 1200px;
+  --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
 
 * {
@@ -17,123 +19,262 @@
 }
 
 .home-container {
-  font-family: "Segoe UI", "Roboto", sans-serif;
-  background-color: rgb(255, 255, 255);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
   color: var(--accent-color);
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 4rem 2rem;
+  animation: fadeIn 0.8s ease-out;
 }
 
-/* === Welcome Section === */
-
+/* Welcome Section */
 .welcome-section {
   text-align: center;
-  padding: 3rem 1rem 5rem;
+  padding: 4rem 1rem 6rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(102, 126, 234, 0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: float 30s infinite linear;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate(-60px, -60px) rotate(360deg);
+  }
 }
 
 .welcome-section h1 {
-  font-size: 3rem;
-  font-weight: 700;
-  color: black;
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   line-height: 1.2;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  animation: fadeIn 1s ease-out 0.2s both;
+  letter-spacing: -1px;
+  position: relative;
+  z-index: 1;
 }
 
 .welcome-section p {
-  font-size: 1.15rem;
-  line-height: 1.8;
+  font-size: 1.25rem;
+  line-height: 2;
   color: var(--subtext-color);
-  max-width: 850px;
-  margin: 0.75rem auto;
+  max-width: 900px;
+  margin: 1rem auto;
+  animation: fadeIn 1s ease-out 0.4s both;
+  position: relative;
+  z-index: 1;
 }
 
-/* === Highlights Section === */
+.welcome-section p:nth-of-type(2) {
+  animation-delay: 0.6s;
+}
 
+/* Highlights Section */
 .highlight-section {
-  padding: 3rem 0;
-  background-color: var(--section-background);
-  border-radius: 30px;
+  padding: 5rem 2rem;
+  background: var(--section-background);
+  border-radius: 32px;
+  position: relative;
+  overflow: hidden;
+  margin: 3rem 0;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.highlight-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gradient);
+  border-radius: 32px 32px 0 0;
 }
 
 .highlight-section h2 {
   text-align: center;
-  font-size: 2rem;
-  font-weight: 600;
-  color: var(--primary-color);
-  margin-bottom: 2.5rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 3.5rem;
+  animation: fadeIn 0.8s ease-out;
+  letter-spacing: -0.5px;
 }
 
 .highlight-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
   padding: 0 1rem;
+  position: relative;
+  z-index: 1;
 }
 
 .highlight-item {
-  padding-bottom: 1.25rem;
-  border-bottom: 2px solid var(--border-color);
+  padding: 2rem 1.5rem;
+  border-bottom: 3px solid var(--border-color);
   position: relative;
   overflow: hidden;
-  min-height: 120px;
+  min-height: 140px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: scaleIn 0.6s ease-out both;
 }
 
+.highlight-item:nth-child(1) { animation-delay: 0.1s; }
+.highlight-item:nth-child(2) { animation-delay: 0.2s; }
+.highlight-item:nth-child(3) { animation-delay: 0.3s; }
+.highlight-item:nth-child(4) { animation-delay: 0.4s; }
+.highlight-item:nth-child(5) { animation-delay: 0.5s; }
+.highlight-item:nth-child(6) { animation-delay: 0.6s; }
+
 .highlight-item::before {
-  content: "";
+  content: '';
   position: absolute;
   bottom: 0;
   left: 0;
-  height: 2px;
+  height: 3px;
   width: 0%;
-  background-color: var(--primary-color);
-  transition: width 0.25s ease-in-out;
+  background: var(--gradient);
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0 0 16px 16px;
+}
+
+.highlight-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--gradient);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+  border-radius: 16px;
+}
+
+.highlight-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+  border-bottom-color: transparent;
 }
 
 .highlight-item:hover::before {
   width: 100%;
 }
 
+.highlight-item:hover::after {
+  opacity: 0.05;
+}
+
 .highlight-item h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: var(--primary-color);
-  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.75rem;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.highlight-item:hover h3 {
+  transform: scale(1.05);
 }
 
 .highlight-item p {
-  font-size: 1rem;
-  color: var(--subtext-color);
-  line-height: 1.6;
-}
-
-/* === Quote Section === */
-
-.quote-section {
-  margin: 5rem auto 2rem;
-  max-width: 800px;
-  background-color: #fefefe;
-  border-left: 5px solid var(--primary-color);
-  padding: 2rem;
-  font-style: italic;
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   color: var(--subtext-color);
   line-height: 1.8;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.highlight-item:hover p {
+  color: var(--accent-color);
+}
+
+/* Quote Section */
+.quote-section {
+  margin: 6rem auto 3rem;
+  max-width: 900px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.9) 100%);
+  border-left: 5px solid;
+  border-image: var(--gradient) 1;
+  padding: 3rem 2.5rem;
+  font-style: italic;
+  font-size: 1.4rem;
+  color: var(--subtext-color);
+  line-height: 2;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 1s ease-out 0.8s both;
+  transition: all 0.3s ease;
+}
+
+.quote-section::before {
+  content: '"';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 8rem;
+  color: rgba(102, 126, 234, 0.1);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.quote-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
 }
 
 .quote-author {
   display: block;
-  margin-top: 1rem;
-  font-weight: 500;
+  margin-top: 1.5rem;
+  font-weight: 600;
   font-style: normal;
   color: var(--accent-color);
   text-align: right;
+  font-size: 1.1rem;
+  position: relative;
 }
 
-/* === Responsive Typography === */
+.quote-author::before {
+  content: '—';
+  margin-right: 0.5rem;
+  color: var(--primary-color);
+}
 
+/* Responsive Typography */
 @media (max-width: 1024px) {
   .home-container {
     padding: 3rem 1.5rem;
@@ -141,32 +282,69 @@
 
   .highlight-list {
     gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   }
 }
 
 @media (max-width: 768px) {
+  .welcome-section {
+    padding: 3rem 1rem 4rem;
+  }
+
   .welcome-section h1 {
-    font-size: 2.2rem;
+    font-size: 2.5rem;
   }
 
   .welcome-section p {
-    font-size: 1rem;
-  }
-
-  .highlight-section h2 {
-    font-size: 1.5rem;
-  }
-
-  .highlight-item h3 {
     font-size: 1.1rem;
   }
 
+  .highlight-section {
+    padding: 3rem 1.5rem;
+    border-radius: 24px;
+  }
+
+  .highlight-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .highlight-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .highlight-item {
+    min-height: auto;
+    padding: 1.5rem;
+  }
+
+  .highlight-item h3 {
+    font-size: 1.3rem;
+  }
+
   .highlight-item p {
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   .quote-section {
-    font-size: 1.05rem;
+    font-size: 1.2rem;
+    padding: 2rem 1.5rem;
+    margin: 4rem auto 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  .highlight-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .quote-section {
+    font-size: 1.1rem;
     padding: 1.5rem;
   }
 }

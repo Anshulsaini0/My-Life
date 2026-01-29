@@ -15,7 +15,7 @@ function Home() {
   return (
     <div className="home-container">
       <section className="welcome-section">
-        <h1>Welcome to Abhay Sati's Digital Life Journal</h1>
+        <h1>Welcome to Anshul Saini's Digital Life Journal</h1>
         <p>
           This isn’t just a portfolio — it’s a mirror of my journey as a developer, dreamer, and learner.
         </p>

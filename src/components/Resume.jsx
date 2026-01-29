@@ -6,98 +6,136 @@ function Resume() {
   return (
     <div className="gow-resume">
       <header className="gow-header">
-        <h1>ABHAY SATI</h1>
-        <p> +91-8006122006 |  abhaysati234@gmail.com</p>
-        <a
-          href="https://www.linkedin.com/in/abhay-sati-79506a35b/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          🔗 linkedin.com/in/abhay-sati-79506a35b
-        </a>
+        <h1>ANSHUL SAINI</h1>
+        <p>Sainianshul521@gmail.com | (+91) 9917004409</p>
+        <div style={{ marginTop: "8px" }}>
+          <a
+            href="https://github.com/Anshulsaini0"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ marginRight: "20px" }}
+          >
+            🔗 @Anshulsaini0
+          </a>
+          <a
+            href="https://www.linkedin.com/in/Anshul-Saini1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            🔗 /Anshul-Saini1
+          </a>
+        </div>
       </header>
 
       <section className="gow-section">
-        <h2> Education</h2>
-        <div className="gow-block">
-          <strong>B.Tech, Computer Science</strong> – Quantum University, India
-          <span className="date"> Sep 2021 – Jul 2025 </span>
-        </div>
-        <div className="gow-block">
-          <strong>Senior Secondary (12th)</strong> – ASASVM, India
-          <span className="date"> Mar 2020 – Apr 2021 </span>
-        </div>
-      </section>
-
-      <section className="gow-section">
-        <h2> Profile Summary</h2>
+        <h2>OBJECTIVE</h2>
         <p>
-          Full Stack Developer passionate about crafting immersive, scalable web
-          applications. Experienced with React.js, Node.js, MongoDB, and clean UI
-          architecture. Thrives on building impactful digital experiences and
-          solving real-world tech challenges.
+          Aspiring to innovate and create impactful technological solutions by blending modern frameworks, clean code practices, and emerging technologies. Committed to contributing to dynamic projects that drive digital transformation while fostering personal growth and advancing team collaboration.
         </p>
       </section>
 
       <section className="gow-section">
-        <h2> Technical Skills</h2>
+        <h2>EDUCATION</h2>
+        <div className="gow-block">
+          <strong>B.Tech (CSE)</strong> | Quantum University
+          <span className="date">CGPA: 7.57 | (2021-2025)</span>
+        </div>
+        <div className="gow-block">
+          <strong>XII (CBSE)</strong> | Dellmond International School
+          <span className="date">60% | 2020</span>
+        </div>
+      </section>
+
+      <section className="gow-section">
+        <h2>SKILLS</h2>
         <div className="gow-technical">
-        <ul>
-          <li> Languages: HTML, CSS, JavaScript, Python, SQL, Apex </li>
-          <li> Frameworks: React.js, Node.js </li>
-          <li> Databases: MongoDB, MySQL </li>
-          <li> Tools: GitHub, VS Code </li>
-          <li> Concepts: SPA Architecture, REST APIs, UI/UX Design </li>
-        </ul>
-        </div>
-      </section>
-
-      <section className="gow-section">
-        <h2> Experience</h2>
-        <div className="gow-block">
-          <strong>Full Stack Developer Intern</strong><br />
-          FEB TECH IT SOLUTION PVT. LTD., Roorkee<br />
-          <span className="date-intern">Jun 2024 – Nov 2024</span>
           <ul>
-            <li>Built full-stack apps with React, Node, MongoDB</li>
-            <li>Optimized UI responsiveness</li>
-            <li>Participated in deployment & production-level debugging</li>
+            <li>Java</li>
+            <li>HTML, CSS & JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MongoDB</li>
           </ul>
         </div>
       </section>
 
       <section className="gow-section">
-        <h2> Projects</h2>
+        <h2>EXPERIENCE</h2>
         <div className="gow-block">
-          <strong>Flyway Realms</strong> – React.js, CSS
+          <strong>Full Stack Development Intern</strong><br />
+          Febtech IT Solutions Pvt. Ltd.<br />
+          <span className="date-intern">August 2024 – November 2024</span>
           <ul>
-            <li>Fantasy travel SPA with immersive UI</li>
-            <li>Mobile-first architecture with CSS</li>
+            <li>Worked on full-stack development projects using modern web technologies</li>
+            <li>Collaborated with teams to build real-world applications</li>
+            <li>Gained hands-on experience in agile workflows and production-level problem solving</li>
           </ul>
         </div>
         <div className="gow-block">
-          <strong>Flight Booking UI</strong> – HTML, CSS
+          <strong>Java Programming Intern</strong><br />
+          InternPe<br />
+          <span className="date-intern">One Month</span>
           <ul>
-            <li>Modern static layout</li>
-            <li>Responsive grid-based visual hierarchy</li>
+            <li>Learned and practiced Java programming fundamentals</li>
+            <li>Completed Java development projects and assignments</li>
           </ul>
         </div>
         <div className="gow-block">
-          <strong>My Self (Portfolio)</strong> – React.js, CSS
+          <strong>Java FullStack Development Course</strong><br />
+          QSpiders, Delhi<br />
+          <span className="date-intern">Enrolled</span>
           <ul>
-            <li>Social-media inspired portfolio</li>
-            <li>Highlighting full-stack projects</li>
+            <li>Currently enrolled in comprehensive Java FullStack Development course</li>
+            <li>Learning both front-end and back-end technologies</li>
+          </ul>
+        </div>
+        <div className="gow-block">
+          <strong>Basic Computer Course Certificate</strong><br />
+          Jyoti Jan Kalyan Udhyog Prashikshan Sewa Sansthan<br />
+          <span className="date-intern">Certificate Obtained</span>
+        </div>
+      </section>
+
+      <section className="gow-section">
+        <h2>PROJECTS</h2>
+        <div className="gow-block">
+          <strong>DropZone</strong> – MERN Stack
+          <ul>
+            <li>Designed and developed a full-stack web application using MongoDB, Express.js, React.js, and Node.js to enable efficient file-sharing and collaboration</li>
+            <li>Implemented secure file upload/download features with backend APIs and integrated real-time updates for a seamless user experience</li>
+          </ul>
+        </div>
+        <div className="gow-block">
+          <strong>BeatsFlow Music</strong> – React.js
+          <ul>
+            <li>Built an interactive and user-friendly music player web application using ReactJS, incorporating dynamic playlists and audio controls</li>
+            <li>Integrated modern React libraries to handle state management and ensure smooth playback functionalities across devices</li>
+          </ul>
+        </div>
+        <div className="gow-block">
+          <strong>Notely</strong> – HTML, CSS & JavaScript
+          <ul>
+            <li>Developed a note-taking web application with dynamic features like creating, editing, and deleting notes, ensuring responsiveness and cross-browser compatibility</li>
+            <li>Wrote optimized JavaScript to handle user interactions efficiently while maintaining a clean and intuitive user interface</li>
+          </ul>
+        </div>
+        <div className="gow-block">
+          <strong>GreenWay</strong> – HTML & CSS
+          <ul>
+            <li>Designed and developed a visually appealing and responsive traveling website to provide an engaging user experience across devices</li>
+            <li>Styled the website using modern CSS techniques, including Flexbox and Grid, for an organized and responsive design</li>
           </ul>
         </div>
       </section>
 
       <section className="gow-section">
-        <h2> Languages</h2>
-        <div className="gow-lang">
-        <ul>
-          <li>English – Proficient</li>
-          <li>Hindi – Native</li>
-        </ul>
+        <h2>EXTRACURRICULAR ACHIEVEMENTS / HOBBIES</h2>
+        <div className="gow-block">
+          <ul>
+            <li>Winner at the Inter-University Cricket championship at Quantum University</li>
+            <li>Have been an active member of my school's cricket team for my time there</li>
+          </ul>
         </div>
       </section>
     </div>

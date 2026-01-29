@@ -1,128 +1,320 @@
+/* Enterprise-level Resume Styles */
 
 body {
   margin: 0;
   padding: 0;
-  background-color: #f5f7fa;
-  font-family: 'SamsungOne', 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(180deg, #f5f7fa 0%, #ffffff 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   color: #1a1a1a;
   line-height: 1.7;
   letter-spacing: 0.25px;
 }
 
-/* === Main Resume Container === */
+/* Main Resume Container */
 .gow-resume {
-  max-width: 1100px;
-  margin: 40px auto;
-  padding: 48px 32px;
-  background-color: #ffffff;
-  border-radius: 20px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
-  border: 1px solid #e4e7ec;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 60px 48px;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1),
+              0 0 0 1px rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.1);
   overflow: hidden;
+  position: relative;
+  animation: scaleIn 0.8s ease-out;
 }
 
-/* === Header === */
+.gow-resume::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Header */
 .gow-header {
   text-align: center;
-  border-bottom: 1px solid #c7ccd4;
-  padding-bottom: 20px;
-  margin-bottom: 40px;
+  border-bottom: 2px solid rgba(102, 126, 234, 0.2);
+  padding-bottom: 30px;
+  margin-bottom: 50px;
+  position: relative;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.gow-header::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
 }
 
 .gow-header h1 {
-  font-size: 2.6rem;
-  font-weight: 700;
-  color: #1b1f24;
-  letter-spacing: 2px;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 3px;
   text-transform: uppercase;
+  margin-bottom: 12px;
+  animation: fadeIn 0.8s ease-out 0.2s both;
 }
 
 .gow-header p {
-  font-size: 1rem;
+  font-size: 1.1rem;
   color: #4f5a67;
+  margin: 8px 0;
+  animation: fadeIn 0.8s ease-out 0.4s both;
 }
 
 .gow-header a {
-  color: #007aff;
+  color: #667eea;
   text-decoration: none;
-  font-weight: 500;
-  margin-top: 6px;
-  display: block;
+  font-weight: 600;
+  margin-top: 8px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  position: relative;
+  animation: fadeIn 0.8s ease-out 0.6s both;
 }
 
-.date{
+.gow-header a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.gow-header a:hover::after {
+  width: 100%;
+}
+
+.gow-header a:hover {
+  color: #764ba2;
+  transform: translateY(-2px);
+}
+
+.date {
   margin-left: 40px;
+  color: #667eea;
+  font-weight: 600;
 }
 
-/* === Section Titles === */
-.gow-section {
-  margin-bottom: 48px;
+.date-intern {
+  display: block;
+  margin-top: 8px;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.95rem;
 }
+
+/* Section Titles */
+.gow-section {
+  margin-bottom: 56px;
+  animation: fadeIn 0.8s ease-out both;
+}
+
+.gow-section:nth-child(2) { animation-delay: 0.1s; }
+.gow-section:nth-child(3) { animation-delay: 0.2s; }
+.gow-section:nth-child(4) { animation-delay: 0.3s; }
+.gow-section:nth-child(5) { animation-delay: 0.4s; }
+.gow-section:nth-child(6) { animation-delay: 0.5s; }
+.gow-section:nth-child(7) { animation-delay: 0.6s; }
 
 .gow-section h2 {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   color: #111;
-  font-weight: 600;
-  padding-left: 12px;
-  border-left: 4px solid #007aff;
-  margin-bottom: 20px;
+  font-weight: 700;
+  padding-left: 16px;
+  border-left: 5px solid;
+  border-image: linear-gradient(180deg, #667eea 0%, #764ba2 100%) 1;
+  margin-bottom: 24px;
   text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.gow-section h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
 }
 
 .gow-technical {
   margin-bottom: 24px;
-  padding-left: 16px;
+  padding-left: 20px;
 }
 
 .gow-block {
-  margin-bottom: 24px;
-  padding-left: 16px;
-  border-left: 2px solid #d3d7dd;
+  margin-bottom: 28px;
+  padding: 20px 20px 20px 24px;
+  border-left: 3px solid rgba(102, 126, 234, 0.3);
+  background: rgba(102, 126, 234, 0.02);
+  border-radius: 0 12px 12px 0;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.gow-block::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: linear-gradient(90deg, rgba(102, 126, 234, 0.1) 0%, transparent 100%);
+  transition: width 0.3s ease;
+}
+
+.gow-block:hover {
+  border-left-color: #667eea;
+  background: rgba(102, 126, 234, 0.05);
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.gow-block:hover::before {
+  width: 100%;
 }
 
 .gow-block strong {
-  font-weight: 600;
+  font-weight: 700;
   color: #1c1c1c;
   display: block;
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .gow-block .date {
-  font-size: 0.85rem;
-  color: #777;
-  margin-top: 4px;
+  font-size: 0.9rem;
+  color: #667eea;
+  margin-top: 6px;
+  font-weight: 600;
 }
 
 .gow-block ul {
-  padding-left: 20px;
-  margin-top: 10px;
+  padding-left: 24px;
+  margin-top: 12px;
 }
 
 .gow-block li {
-  font-size: 1rem;
-  margin-bottom: 8px;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
   color: #2c2c2c;
   list-style-type: disc;
+  line-height: 1.7;
+  transition: color 0.3s ease;
 }
 
-/* === Responsive === */
+.gow-block:hover li {
+  color: #1a1a1a;
+}
+
+.gow-lang {
+  margin-bottom: 24px;
+  padding-left: 20px;
+}
+
+.gow-lang ul {
+  list-style: none;
+  padding: 0;
+}
+
+.gow-lang li {
+  padding: 8px 0;
+  font-size: 1.05rem;
+  color: #2c2c2c;
+  position: relative;
+  padding-left: 24px;
+}
+
+.gow-lang li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
 @media (max-width: 768px) {
   .gow-resume {
-    padding: 28px 16px;
+    padding: 40px 24px;
+    margin: 30px auto;
+    border-radius: 20px;
   }
 
   .gow-header h1 {
-    font-size: 2rem;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+  }
+
+  .gow-header p {
+    font-size: 1rem;
+  }
+
+  .gow-section {
+    margin-bottom: 40px;
   }
 
   .gow-section h2 {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
+    padding-left: 12px;
+  }
+
+  .gow-block {
+    padding: 16px 16px 16px 20px;
+  }
+
+  .gow-block strong {
+    font-size: 1.05rem;
   }
 
   .gow-block li {
     font-size: 0.95rem;
   }
+
+  .date {
+    margin-left: 0;
+    display: block;
+    margin-top: 8px;
+  }
 }
-.gow-lang {
-  margin-bottom: 24px;
-  padding-left: 16px;
+
+@media (max-width: 480px) {
+  .gow-resume {
+    padding: 32px 20px;
+  }
+
+  .gow-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .gow-section h2 {
+    font-size: 1.25rem;
+  }
 }
